@@ -1,7 +1,7 @@
 variable "ami_id" {
   description = "AMI ID of joindevops RHEL9"
   type        = string
-  default     = "ami-09c813fb71547fc4f"
+  default     = "ami-0220d79f3f480ecf5"
 }
 
 variable "instance_type" {
@@ -16,7 +16,7 @@ variable "ec2_tags"{
     }
 }
 variable "sg_name"{
-    default = "allow-all"
+    default = "allow-all-1"
 
 }
 variable "sg_description" {
@@ -37,7 +37,7 @@ variable "cidr_blocks"{
 
 variable "sg_tags" {
     default = {
-        name = "allow-all"
+        Name = "allow-all-traffic"
     }
 }
 variable "environment"{ 
@@ -49,9 +49,9 @@ variable "instances" {
 } 
 
 variable "zone_id" {
-    default = "Z0673912SPW6GV3I8NW2"
+    default = "Z05169793PXSJ01X7N5ZV"
 }
 
 variable "domain_name" {
-     default = "daws84s.cfd"
+     default = "kodari.online"
 }

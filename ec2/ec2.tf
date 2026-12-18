@@ -1,8 +1,8 @@
 
 resource "aws_instance" "roboshop" {
-  ami           = "ami-09c813fb71547fc4f"
+  ami           = "ami-0220d79f3f480ecf5"
   instance_type = "t3.micro"
-  vpc_security_group_ids = [ aws_security_group.allow_all.id ]
+  vpc_security_group_ids = [ aws_security_group.allow_all.id ] 
   # vpc_security_group_ids = local.sg_id
   tags = {
     Name = "HelloWorld"
@@ -16,11 +16,11 @@ resource "aws_security_group" "allow_all" {
     ingress {
         from_port        = 0
         to_port          = 0
-        protocol         = "-1" #-1-->all traffic allow
-        cidr_blocks      = ["0.0.0.0/0"] #internet notation 
-        ipv6_cidr_blocks = ["::/0"]
+        protocol         = "-1" #-1-->all traffic allowing 
+        cidr_blocks      = ["0.0.0.0/0"] #internet notation     
+        ipv6_cidr_blocks = ["::/0"]  
     }
-    #outbound rules
+    #outbound rules                         
     egress {
         from_port        = 0
         to_port          = 0

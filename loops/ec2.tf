@@ -6,6 +6,7 @@ resource "aws_instance" "roboshop" {
 
   tags = {
     Name = var.instances[count.index] #created instances like mongodb, mysql,redis,mysql,rabbitmq
+    Environment = var.environment
   }
 }
 # ALLOW ALL SG
@@ -31,3 +32,4 @@ resource "aws_security_group" "allow_all" {
   tags = var.sg_tags
 }
   
+#terraform apply -var="environment=dev" give command line 

@@ -1,7 +1,7 @@
 variable "ami_id" {
   description = "AMI ID of joindevops RHEL9"
   type        = string
-  default     = "ami-09c813fb71547fc4f"
+  default     = "ami-0220d79f3f480ecf5"
 }
 
 variable "instance_type" {
@@ -11,8 +11,8 @@ variable "instance_type" {
 variable "ec2_tags"{
     type = map (string)
     default = {
-        name = "helloworld"
-        purpose = "variable-demo"
+        Name = "Hello-world"
+        Purpose = "variable-demo"
     }
 }
 variable "sg_name"{
@@ -37,8 +37,17 @@ variable "cidr_blocks"{
 
 variable "sg_tags" {
     default = {
-        name = "allow-all"
+        Name = "Allow-all-traffic"
     }
   
 }
-    
+
+variable "ssh_from_port" {
+  type    = number
+  default = 22
+}
+
+variable "ssh_to_port" {
+  type    = number
+  default = 22
+}

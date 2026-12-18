@@ -7,7 +7,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket = "sr-remote-state-dev1"
+    bucket = "sc-devops-backend"
     key    = "provisioners"
     region = "us-east-1"
     encrypt      = true  

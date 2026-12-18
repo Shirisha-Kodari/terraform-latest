@@ -43,3 +43,11 @@ variable "sg_tags" {
 variable "environment"{ 
     default = "prod"
 }
+
+/* variable "environment"{ 
+    default = "dev"
+} */
+
+# variable "environment"{ 
+#     default = "prod"
+# }

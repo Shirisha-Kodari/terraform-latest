@@ -19,6 +19,23 @@ resource "aws_security_group" "allow_all" {
     cidr_blocks      = var.cidr_blocks
     ipv6_cidr_blocks = ["::/0"]
   }
+
+  ingress {
+    from_port        = var.from_port
+    to_port          = var.to_port
+    protocol         = "tcp"
+    cidr_blocks      = var.cidr_blocks
+    ipv6_cidr_blocks = ["::/0"]
+  }
+
+#   ingress {
+#   from_port        = var.ssh_from_port
+#   to_port          = var.ssh_to_port
+#   protocol         = "tcp"
+#   cidr_blocks      = var.cidr_blocks
+#   ipv6_cidr_blocks = ["::/0"]
+# }
+
   egress {
     from_port        = var.from_port
     to_port          = var.to_port
